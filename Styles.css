@@ -1,0 +1,99 @@
+.container{
+width: 1500px;
+position: relative;
+transition-duration: 2s;
+}
+.child1 , .child2,.child3,.child4{
+    display: inline-block;
+    width: 350px;
+    height: 290px;
+    padding: 10px;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.child5,.child6,.child7,.child8{
+    display: inline-block;
+    width: 350px;
+    height: 290px;
+    padding: 10px;
+
+}
+img{
+    width: 100%;
+     height: 100%;
+
+}
+#chiraiya,#bairan,#ganga,#panchayt{
+position: absolute;
+top: 40px;
+padding: 70px;
+
+}
+#bhay,#kishori,#summer,#rishab{
+    position: absolute;
+bottom: 40px;
+padding: 70px;
+
+}
+.child1:hover{
+    background-color: aqua;
+    color: white;
+    font-size: 30px;
+    font-style: italic;
+}
+.container> div:hover img {
+    display: none;
+}
+.container > div:hover p {
+    display: block; 
+    padding: 10px;
+}
+.container p {
+    display: none;   
+}
+.child2:hover{
+    background-color: rgb(131, 49, 198);
+    color:white;
+    font-size: 30px;
+    font-style: italic;
+}
+.child3:hover{
+    background-color:rgb(243, 186, 234);
+    color:black;
+    font-size: 30px;
+    font-style: italic;
+}
+.child4:hover{
+    background-color:lightslategray;
+    color:white;
+    font-size: 30px;
+    font-style: italic;
+}
+.child5:hover{
+    background-color:lightcyan;
+    color:black;
+    font-size: 30px;
+    font-style: italic;
+}
+.child6:hover{
+    background-color:lightslategray;
+    color:white;
+    font-size: 30px;
+    font-style: italic;
+}
+.child7:hover{
+    background-color:lemonchiffon;
+    color:black;
+    font-size: 30px;
+    font-style: italic; 
+}
+
+    .child8:hover{
+    background-color:khaki
+    ;
+    color:black;
+    font-size: 30px;
+    font-style: italic;
+    }
